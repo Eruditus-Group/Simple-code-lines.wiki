@@ -1,4 +1,3 @@
 
 ***
-**Powered by Tom Cárdenas**
-***
+[Tom Cardenas](https://github.com/Eruditus-Group)***
