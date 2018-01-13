@@ -1,4 +1,4 @@
 # **Simple code lines**
 
-* [Ruby](#ruby)
+* Ruby [Ruby](/ruby)
 * Upgrading to Ruby 2.4.1
